@@ -1,6 +1,6 @@
 # OpenWrt ESXi Minimal - Nikki (Agent Guidelines)
 
-This repository contains configuration for building a minimal OpenWrt 24.10 firmware image optimized for ESXi deployment, using **Nikki** (mihomo/Clash.Meta management UI).
+This repository contains configuration for building a minimal OpenWrt 25.12 firmware image optimized for ESXi deployment, using **Nikki** (mihomo/Clash.Meta management UI).
 
 ## Build Commands
 
@@ -95,7 +95,7 @@ make -j$(nproc) || make -j1 V=s
 
 The `.github/workflows/build-openwrt.yml` builds the firmware on:
 - Ubuntu 22.04 runner
-- User-specified OpenWrt version (default: v24.10.5)
+- User-specified OpenWrt version (default: v25.12.4)
 - Clones from multiple mirrors (GitHub, official, Gitee) for reliability
 - Adds nikki feed before feeds update
 - Outputs VMDK artifacts for ESXi deployment

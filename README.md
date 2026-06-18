@@ -1,6 +1,6 @@
 # OpenWrt ESXi Minimal - Nikki
 
-为ESXi虚拟机优化的OpenWrt 24.10精简固件，专用于Photon OS Docker透明代理。
+为ESXi虚拟机优化的OpenWrt 25.12精简固件，专用于Photon OS Docker透明代理。
 
 使用 **Nikki** (mihomo/Clash.Meta 管理界面) 替代 momo/SingBox。
 
@@ -29,9 +29,9 @@
 ### 使用GitHub Actions构建
 
 1. 点击 `Actions` 标签
-2. 选择 `Build OpenWrt 24.10 for ESXi - Nikki` workflow
+2. 选择 `Build OpenWrt 25.12 for ESXi - Nikki` workflow
 3. 点击 `Run workflow`
-4. 选择或输入OpenWrt版本（默认v24.10.5）
+4. 选择或输入OpenWrt版本（默认v25.12.4）
 5. 等待构建完成（首次约40-50分钟，缓存后约15-20分钟）
 
 ### 下载固件

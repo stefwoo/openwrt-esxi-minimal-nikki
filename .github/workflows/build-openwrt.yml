@@ -1,4 +1,4 @@
-name: Build OpenWrt 24.10 for ESXi - Nikki
+name: Build OpenWrt 25.12 for ESXi - Nikki
 
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
       openwrt_version:
         description: 'OpenWrt version tag'
         required: true
-        default: 'v24.10.5'
+        default: 'v25.12.4'
 
 jobs:
   build:
